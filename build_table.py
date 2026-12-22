@@ -23,7 +23,7 @@ from pathlib import Path
 import excel
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-TOOL = "pubmed-local-llm-table"
+TOOL = "pubmed-to-excel"
 MAX_ABSTRACT_CHARS = 8000  # keeps prompt + answer inside the context window
 CONTEXT_TOKENS = 4096
 

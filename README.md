@@ -1,4 +1,4 @@
-# pubmed-local-llm-table
+# Summarize PubMed abstracts into an Excel table using a small local LLM
 
 **Turn a PubMed search into an Excel table of what each paper studied and found, using a small AI model on your own computer.**
 
@@ -36,8 +36,8 @@ SOST, which the model left out. **Use the table to decide what to read, not as a
 You need Python 3.9+ and [Ollama](https://ollama.com). There are no Python packages to install.
 
 ```bash
-git clone https://github.com/sudiptabaroi/pubmed-local-llm-table.git
-cd pubmed-local-llm-table
+git clone https://github.com/sudiptabaroi/Summarize-PubMed-abstracts-into-an-Excel-table-using-a-small-local-LLM.git
+cd Summarize-PubMed-abstracts-into-an-Excel-table-using-a-small-local-LLM
 ollama pull qwen2.5:7b
 
 # Try 5 papers, then check them by eye
