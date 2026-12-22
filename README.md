@@ -10,7 +10,7 @@ card, so you can decide what to read.
 flowchart LR
     A[Your PubMed search] --> B[Download abstracts]
     B --> C[Local AI model reads one at a time]
-    C --> D[Check for invented numbers and names]
+    C --> D[Flag numbers or gene names not found in the abstract]
     D --> E[Excel table]
 ```
 
@@ -66,14 +66,14 @@ Add `--count-only` to see how many papers match before you start.
 | Choice | Reason |
 |---|---|
 | Titles, authors, years and DOIs come from PubMed, not the model | A model can invent references |
-| Each row is checked against its own abstract | Catches invented numbers and gene names |
+| Each row is checked against its own abstract | Catches numbers and gene names the AI may have made up |
 | The model is told to ignore background studies | In testing, it recorded a mouse model that was only mentioned as earlier work |
 | One abstract at a time, in a fixed format | Fits a small model's limited context |
 | Python standard library only | Runs on a basic server with nothing to install |
 
 ## Limits
 
-- `ok` in the Check column means no invented numbers or names were found. It does **not** mean
+- `ok` in the Check column means every number and gene name was found in the abstract. It does **not** mean
   the finding is right. A reversed direction or a missed result would not be caught.
 - Accuracy has not been formally measured yet. Check a sample by hand for your own topic.
 - Only abstracts are read, not full papers, and this is not a systematic review.

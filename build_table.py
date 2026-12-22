@@ -233,7 +233,7 @@ def write_excel(rows, path, query, model):
     about = excel.sheet(["Item", "Detail"], [
         ["PubMed search", query], ["Updated", date.today().isoformat()],
         ["Papers", len(rows)], ["Model", model],
-        ["Check column", "'ok' means no invented numbers or names were found. It does not "
+        ["Check column", "'ok' means every number and gene name was found in the abstract. It does not "
                          "mean the finding is right. Yellow cells need a look."],
         ["Use", "For deciding what to read. Check the paper before citing it."]],
         [18, 100], table=False)
