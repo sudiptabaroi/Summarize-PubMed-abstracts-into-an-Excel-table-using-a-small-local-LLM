@@ -1,0 +1,6 @@
+# Results and private searches stay on your computer
+results*/
+queries/private*
+my_query*
+*.log
+__pycache__/

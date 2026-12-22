@@ -1,0 +1,4 @@
+# Example: how osteocytes respond to mechanical loading through sclerostin
+# Lines starting with # are ignored. Lines are joined into one PubMed search.
+osteocyte*[tiab] AND sclerostin[tiab] AND mechanical[tiab]
+AND hasabstract NOT review[pt]
